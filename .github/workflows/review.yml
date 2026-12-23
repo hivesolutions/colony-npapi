@@ -63,8 +63,8 @@ jobs:
                Python 2.7 and on Python 3.13 alike (both branches of the C API),
                C code that builds as C99 on Linux and macOS and as C++ on
                Windows, no type annotations in the `.py` files (they belong in
-               `.pyi` files), the black formatting, the CRLF line endings of the
-               files kept as they are, `not item in list` and `item == None`,
+               `.pyi` files), the black formatting, LF as the line ending
+               of every file but the native ones of Windows, `not item in list` and `item == None`,
                the commenting style of the project, and the version of
                `setup.py` not bumped.
             3. Tests: the new and changed code covered by tests written like the
